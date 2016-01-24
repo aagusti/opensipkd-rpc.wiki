@@ -1,4 +1,4 @@
-# Method RPC-PBB
+RPC PBB adah RPC untuk mengekspose method-method yang berhubungan dengan data PBB untuk dapat digunakan oleh aplikasi lain 
 ## get_info_op_bphtb
 Method ini digunakan untuk membaca data objek pajak PBB berdasarkan NOP dan Tahun SPPT
 Input
@@ -27,3 +27,16 @@ Method ini digunakan untuk membaca data Informasi Objek Pajak Ketetapan dan Pemb
 
 Output:
 SPPT Field(s)
+
+## get_piutang_by_nop
+Method ini digunakan untuk membaca data Informasi Piutang Objek Pajak Selama kurun waktu tertentu
+Input
+* <code>kode</code>  diisi Nomor Objek Pajak (nop)
+* <code>tahun</code> diisi Tahun Pajak SPPT SPPT
+* <code>countcode> diisi jumlah tahun terutang SPPT
+
+Output:
+* <code>pokok</code>
+* <code>bayar</code>
+* <code>denda_sppt</code>
+* <code>sisa</code>
