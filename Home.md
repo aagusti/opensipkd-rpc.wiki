@@ -14,3 +14,7 @@ Nama header	Keterangan	 Contoh Data
 * userid	User ID yang akan mengakses	user-ws
 * signature	Signature dengan pola HMAC-256	wtl7nDjOGWqVFS/oESUbEoOyQWyJItLIFWMZvASYpmQ=
 * key	        Time Stamp dengan format Unix-Based	1424087283
+
+# Module
+RPC-PBB
+RPC-USER
