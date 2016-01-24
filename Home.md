@@ -16,5 +16,5 @@ Nama header	Keterangan	 Contoh Data
 * key	        Time Stamp dengan format Unix-Based	1424087283
 
 # Module
-* RPC-PBB
+* [RPC-PBB](https://github.com/aagusti/opensipkd-rpc/wiki/RPC-PBB)
 * RPC-USER
