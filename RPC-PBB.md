@@ -33,7 +33,7 @@ Method ini digunakan untuk membaca data Informasi Piutang Objek Pajak Selama kur
 Input
 * <code>kode</code>  diisi Nomor Objek Pajak (nop)
 * <code>tahun</code> diisi Tahun Pajak SPPT SPPT
-* <code>countcode> diisi jumlah tahun terutang SPPT
+* <code>count</code> diisi jumlah tahun terutang SPPT
 
 Output:
 * <code>pokok</code>
