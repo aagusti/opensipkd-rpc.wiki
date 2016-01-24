@@ -37,6 +37,6 @@ Input
 
 Output:
 * <code>pokok</code>
-* <code>bayar</code>
 * <code>denda_sppt</code>
+* <code>bayar</code>
 * <code>sisa</code>
