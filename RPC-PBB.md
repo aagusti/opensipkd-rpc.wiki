@@ -28,6 +28,34 @@ Method ini digunakan untuk membaca data Informasi Objek Pajak Ketetapan dan Pemb
 Output:
 SPPT Field(s)
 
+## get_sppt_dop
+Method ini digunakan untuk membaca data Informasi sppt dan dop dluar nm dan alamat wp
+Input
+* <code>kode</code>  diisi Nomor Objek Pajak (nop)
+* <code>tahun</code> diisi Tahun Pajak SPPT SPPT
+
+Output:
+* `nop`
+* `nm_kecamatan`
+* `rw_op
+* `jalan_op`
+* `njop_bng_sppt` 
+* `status_pembayaran_sppt` 
+* `luas_bumi_sppt` 
+* `tgl_bayar`
+* `luas_bng_beban`
+* `luas_bumi_beban` 
+* `njop_bumi_sppt` 
+* `blok_kav_no_op` 
+* `thn_pajak_sppt` 
+* `nm_kelurahan`
+* `rt_op` 
+* `njop_bumi_beban` 
+* `nm_dati2`
+* `pbb_yg_harus_dibayar_sppt` 
+* `luas_bng_sppt`
+* `njop_bng_beban`
+
 ## get_piutang_by_nop
 Method ini digunakan untuk membaca data Informasi Piutang Objek Pajak Selama kurun waktu tertentu
 Input
