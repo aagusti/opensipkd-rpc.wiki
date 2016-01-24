@@ -11,9 +11,9 @@ Aplikasi opensipkd-rpc berfungsi untuk mengekspose methode yang dapat digunakan 
 
 Untuk menjaga keamananan dari setiap request data, setiap HTTP-POST yang dikirim harus mengandung HTTP-Header seperti berikut ini.
 Nama header	Keterangan	 Contoh Data
-* userid	User ID yang akan mengakses	user-ws
-* signature	Signature dengan pola HMAC-256	wtl7nDjOGWqVFS/oESUbEoOyQWyJItLIFWMZvASYpmQ=
-* key	        Time Stamp dengan format Unix-Based	1424087283
+* userid	User ID yang akan mengakses	
+* signature	Signature dengan pola HMAC-256	
+* key	        Time Stamp dengan format Unix-Based
 
 # Module
 * [RPC-PBB](https://github.com/aagusti/opensipkd-rpc/wiki/RPC-PBB)
